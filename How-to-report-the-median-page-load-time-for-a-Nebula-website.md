@@ -9,3 +9,5 @@ Note that the `Avg. User Timing (sec)` column heading total is likely much highe
 To avoid this, apply a Secondary Dimension of `Hit ID` to the report. Make sure you are sorted by the `Avg. User Timing (sec)`. Then divide the total User Timing Sample number by 2. In the case above, the 100 total divided by 2 would be 50. Now, find the 50th row and look at the Avg. User Timing (sec) column. Since this is a single point of data (and not an average) **this is the median value**!
 
 In a real-world example of 84 user timings, the overall average was **5.33 seconds**, but the median was **2.64 seconds**.
+
+**Tip: Use segments in Google Analytics to see how page load time changes with different cohorts!**
