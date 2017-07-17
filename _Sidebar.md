@@ -1,6 +1,6 @@
 # Useful Links
 
-[Nebula Functions](https://gearside.com/nebula/documentation/functions/)
+[Nebula Functions](https://gearside.com/nebula/documentation/functions/?utm_campaign=documentation&utm_source=github&utm_medium=wiki)
 
 ## Analytics
 [Google Analytics](https://analytics.google.com)
@@ -18,12 +18,16 @@
 [Google Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool/)
 [Favicon Generator](https://realfavicongenerator.net/)
 
-## Advertising
-[Facebook Ads Manager](https://www.facebook.com/ads/manager)
-
 ## Optimization
+[Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
+[Web Page Test](https://www.webpagetest.org/)
+[Pingdom Tools](https://tools.pingdom.com/)
 [Optimizilla](http://optimizilla.com/)
 [SVGOMG](https://jakearchibald.github.io/svgomg/)
+
+## Advertising
+[Google AdWords](https://adwords.google.com)
+[Facebook Ads Manager](https://www.facebook.com/ads/manager)
 
 ## Monetization
 [Google AdSense](https://www.google.com/adsense/)
