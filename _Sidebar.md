@@ -1,6 +1,6 @@
 # Useful Links
 
-[Nebula Functions](https://gearside.com/nebula/documentation/functions/?utm_campaign=documentation&utm_source=github&utm_medium=wiki)
+[Nebula Functions](https://gearside.com/nebula/documentation/functions/?utm_campaign=documentation&utm_source=github&utm_medium=wiki+sidebar)
 
 
 ## Analytics
