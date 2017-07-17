@@ -1,1 +1,3 @@
-Welcome to the Nebula wiki!
+Welcome to the Nebula wiki! This will be used for more advanced tips, tricks, and tutorials.
+
+For documentation and examples of Nebula functions, [refer to the official website](https://gearside.com/nebula).
