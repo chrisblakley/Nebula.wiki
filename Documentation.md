@@ -1,1 +1,0 @@
-For documentation and examples of Nebula functions, [refer to the official website](https://gearside.com/nebula).
