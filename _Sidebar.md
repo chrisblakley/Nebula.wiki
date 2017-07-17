@@ -23,6 +23,8 @@
 
 ## Metadata
 
+[Google My Business](https://www.google.com/business/)
+
 [Facebook Open Graph Debugger](https://developers.facebook.com/tools/debug/)
 
 [Twitter Card Validator](https://cards-dev.twitter.com/validator)
