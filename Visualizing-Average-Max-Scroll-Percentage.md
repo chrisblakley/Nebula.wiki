@@ -1,3 +1,5 @@
+**Note:** This is a functionality of the [Nebula Companion plugin](https://github.com/chrisblakley/Nebula-Companion).
+
 Nebula provides Google Analytics data so that the calculated metric of "Avg. Max Scroll Percentage" can be created. A custom report can be created to show the Page, Unique Pageviews, and Avg. Max Scroll Percentage, and after clicking into a page it shows the device category along with its respective Unique Pageviews and Avg. Max Scroll Percentage as well. Within that will show data on the actual browser size.
 
 These metrics are great for determining how far are users scrolling on various pages on their device. For example,  the average max scroll percentage for the homepage on desktop may be 28%.
